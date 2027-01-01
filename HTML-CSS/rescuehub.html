@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            margin: 0px;
+            text-align: center;
+            font-family: arial;
+        }
+
+        header{
+            margin: 0%;
+            background-color: rgb(197, 12, 12);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-family: arial;
+            font-size: 18px;
+
+        }
+        .main{
+            background-color: black;
+            color: white;
+            padding: 25px;
+            font-weight: bold;
+            
+            nav{
+                display: flex;
+                flex-direction: row;
+                gap: 30px;
+                justify-content: center;
+                text-align: center;
+                position: sticky;
+                color: red;
+            }
+           
+
+        }
+        .emergency{
+            padding: 50px;
+            background-color: rgb(239, 197, 204) ;
+            text-align: center;
+            font-family: arial;
+            font-size: 20px;
+
+            button{
+                background-color: red;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                padding: 15px;
+                font-weight: bold;
+            }
+        }
+        
+        .main-cart{
+            font-family: arial;
+            padding: 50px;
+            h1{
+                padding-bottom: 30px;
+            }
+          
+        }
+        .cart{
+            border: 1px solid gray;
+            border-radius: 9px;
+            padding: 30px;
+            width: 190px;
+            text-align: center;
+            margin: auto;
+            button{
+                background-color: red;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                padding: 15px;
+                font-weight: bold;
+            }
+        }
+        .card{
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        .e-contact{
+            background-color: antiquewhite;
+           padding: 50px;
+
+        }
+        .contact{
+         
+            background-color: aliceblue;
+            border: 1px solid red;
+            border-radius: 20px;
+            width: 300px;
+            height: 200px;
+            padding: 20px;
+            padding-bottom: 30px;
+            text-align: start;
+            margin-top: 0px;
+            margin: auto;
+        
+        }
+        footer{
+            padding: 30px;
+            background-color: black;
+            color: white;
+            font-size: large;
+            /* margin-top: 0px; */
+        }
+        @media (max-width:700px)
+        {
+            .card{
+                flex-direction: column;
+                width: 100%;
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>RescueHub</h1>
+        <p>Emergency Assistance at Your Fingertips</p>
+    </header>
+    
+    <div class="main">
+        <nav>
+            <a href="#home"><span>Home</span></a>
+            <a href="#emergency"><span>Emergency</span></a>
+            <a href="#hospital"><span>Hospitals</span></a>
+            <a href="#contact"><span>Contact</span></a>
+        </nav>
+    </div>
+
+    <div id="home" class="emergency" >
+        <h1>Emergency Assistance</h1>
+        <p>Stay calm. Get the right help at the right time.</p>
+        <button>Get Emergency Help</button>
+
+    </div>
+
+    
+    <div class="main-cart" id="emergency">   
+
+        <h1>Emergency Services</h1>
+           <div class="card">
+             <div class="cart">
+                <h1>🚑</h1>
+                <h1>Ambulance</h1>
+                <p>Get immediate medical transportation.</p>
+                <button>Call Ambulance</button>
+            </div>
+            <div class="cart">
+                <h1>🚓</h1>
+                <h1>Police</h1>
+                <p>Get immediate medical transportation.</p>
+                <button>contact Police</button>
+            </div>
+            <div class="cart">
+                <h1>🚒</h1>
+                <h1>Fire Service</h1>
+                <p>Get immediate medical transportation.</p>
+                <button>Call Fire Service</button>
+            </div>
+           </div>
+        
+    </div>
+    <div class="e-contact" id="contact">
+        <h2>📞 Emergency contact</h2>
+        <div class="contact">
+            <div >
+                <p>🚑Police: <b>100</b></p>
+                <hr>
+                <p>🚑 Ambulance: <b>108</b></p>
+                <hr>
+                <p>🚒 Fire Service: <b>101</b></p>
+                <hr>
+                <p>🆘 Emergency: <b>112</b></p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <span id="home">© 2026 RescueHub | Emergency Assistance</span>
+    </footer>
+</body>
+</html>
